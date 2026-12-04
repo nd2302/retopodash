@@ -36,7 +36,8 @@ directory, or run `python scripts/build.py` and install `dist/retopodash-x.y.z.z
   options, and errors raised as `OpError` with a message a user can act on.
 - Avoid pure-Python loops over every face of large scans; use numpy or bmesh operators, and
   batch bmesh operator calls (each one touches the whole mesh).
-- Bump the version in both `blender_manifest.toml` and `bl_info`, add a CHANGELOG entry, then
-  tag `vX.Y.Z` to publish a release.
+- Bump the version in both `blender_manifest.toml` and `bl_info` and add a CHANGELOG entry.
+  Then on GitHub: Releases > Draft a new release, tag `vX.Y.Z`, paste the CHANGELOG entry,
+  Publish. The release workflow builds the extension and skill zips and attaches them.
 
 By contributing you agree your work is released under GPL-3.0-or-later.
