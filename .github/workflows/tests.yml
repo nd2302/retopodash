@@ -24,7 +24,7 @@ jobs:
       - name: System libraries Blender needs
         run: sudo apt-get update && sudo apt-get install -y libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1
       - name: Install Blender as a Python module
-        run: pip install "bpy==${{ matrix.bpy }}"
+        run: pip install "bpy==${{ matrix.bpy }}" ezdxf
       - name: Run tests
         run: python tests/run_all.py
 

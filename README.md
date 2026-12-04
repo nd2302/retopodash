@@ -117,7 +117,7 @@ support loops or creases on sharp panel edges, and one half modelled with a mirr
 ## Development
 
 ```bash
-pip install bpy==4.2.0            # Python 3.11; newer bpy versions need newer Python
+pip install bpy==4.2.0 ezdxf      # Python 3.11; newer bpy versions need newer Python
 python tests/run_all.py           # unit and workflow tests, a few seconds each
 python scripts/build.py           # extension zip and the skill package into dist/
 ```

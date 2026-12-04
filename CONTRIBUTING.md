@@ -8,7 +8,7 @@ Thanks for helping. Bug reports with a screenshot or a small shareable .blend he
 git clone https://github.com/nd2302/retopodash
 cd retopodash
 python -m venv .venv && . .venv/bin/activate
-pip install "bpy==4.2.*"          # Python 3.11; bpy 5.x needs Python 3.13
+pip install "bpy==4.2.*" ezdxf   # Python 3.11; bpy 5.x needs Python 3.13
 python tests/run_all.py
 ```
 
