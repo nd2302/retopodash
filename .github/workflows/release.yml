@@ -18,12 +18,15 @@ jobs:
         with:
           python-version: "3.11"
       - name: Check the tag matches the manifest
+        env:
+          TAG: ${{ github.event.release.tag_name }}
         run: |
           v=$(grep -m1 '^version' retopodash/blender_manifest.toml | cut -d'"' -f2)
-          test "v$v" = "${{ github.event.release.tag_name }}" || { echo "tag ${{ github.event.release.tag_name }} != manifest v$v"; exit 1; }
+          test "v$v" = "$TAG" || { echo "tag $TAG != manifest v$v"; exit 1; }
       - name: Build
         run: python scripts/build.py
       - name: Attach to the release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload "${{ github.event.release.tag_name }}" dist/*.zip --clobber
+          TAG: ${{ github.event.release.tag_name }}
+        run: gh release upload "$TAG" dist/*.zip --clobber
