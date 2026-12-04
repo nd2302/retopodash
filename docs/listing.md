@@ -29,8 +29,10 @@ whole workflow through a Blender MCP connection.
 **Links:** Source and documentation: https://github.com/nd2302/retopodash ·
 Issues: https://github.com/nd2302/retopodash/issues
 
-**Screenshots:** `docs/images/r1-cut-panel.png`, `docs/images/r1-fairing-cage.png`,
-`docs/images/r1-before-after.png`, `docs/images/r1-gap-map.png`.
+**Screenshots:** `docs/images/z4-boot-lid-before-after.png`,
+`docs/images/z4-boot-lid-topology.png`, `docs/images/r1-cut-panel.png`,
+`docs/images/r1-fairing-cage.png`, `docs/images/r1-before-after.png`,
+`docs/images/r1-gap-map.png`.
 
 ## Superhive
 
@@ -73,6 +75,8 @@ GitHub.
 
 **Tags:** retopology, scan, 3D scanning, body kit, hard surface, modelling, subdivision,
 3D printing, CAD, DXF
+
+**Gallery images:** the same as the Extensions screenshots, boot lid pair first.
 
 **Product files to upload:** `retopodash-x.y.z.zip`, `retopodash-skill.zip`, and a PDF of the
 docs (print `docs/` to PDF, or link to GitHub).

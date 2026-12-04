@@ -4,6 +4,8 @@ Game and render models are usually one big triangulated body with split vertices
 every seam, holes for badges and lamps, and smooth shading faked with custom normals. Editing
 them directly folds and tears; RetopoDash rebuilds a panel on top instead.
 
+![The stock boot lid (left) and the rebuilt, smoothed lid (right)](images/z4-boot-lid-before-after.png)
+
 ## 1. Cut the panel out
 
 Put the 3D cursor on the panel (**Shift+right-click**), select the model and run **Cut Panel
@@ -26,11 +28,17 @@ fill each patch. A lip or ducktail gets rows bunched towards it if you fill with
 
 For awkward outlines, **Auto Quads** is the quick route.
 
+![Stock mesh (left) and the rebuilt cage, 1,536 quads with the mirror (right)](images/z4-boot-lid-topology.png)
+
 ## 3. Fit and measure
 
 **Fit to Subdivision**, then **Measure Gap**. On a boot lid rebuilt this way the smoothed
 result sat 0.3 to 0.6 mm from the stock surface on average, against 1 to 2 mm (and up to
 12 mm at the lip) for the same cage left on the surface and subdivided.
+
+The lid in these pictures comes from a friend's car model, used with permission. The rebuild
+leaves out the badge recess and the third brake light slot on purpose: they are capped so the
+panel can be reshaped as one clean surface.
 
 ## Respect the source
 

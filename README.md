@@ -4,7 +4,9 @@
 aero parts and printed accessories.** A Blender add-on by [Dash Welt](https://dashwelt.com),
 with an optional Claude skill that drives it for you.
 
-![A side fairing cut out of a bike scan and rebuilt as a quad cage](docs/images/r1-fairing-cage.png)
+![A stock car boot lid (left) and its RetopoDash rebuild, smoothed (right)](docs/images/z4-boot-lid-before-after.png)
+
+![The stock mesh, mostly triangles (left), and the all-quad cage RetopoDash laid over it (right)](docs/images/z4-boot-lid-topology.png)
 
 Rebuilding a part from a scan usually means placing vertices one by one, extruding along
 the surface, nudging everything back onto it and filling faces, again and again. RetopoDash
@@ -65,6 +67,8 @@ Works on Blender 4.2 LTS and newer (tested on 4.2, 5.1, 5.2 and 5.3).
 5. **Check Topology** flags n-gons, bad poles, stretched or flipped faces and anything off
    the surface.
 6. **Fit to Subdivision**, **Finalise Mesh**, then **Thicken for Print** or **Export DXF Lines**.
+
+![A side fairing cut out of a bike scan and rebuilt as a quad cage](docs/images/r1-fairing-cage.png)
 
 More detail: [Getting started](docs/getting-started.md) ·
 [Scans](docs/scans.md) · [Downloaded models](docs/models.md) ·
