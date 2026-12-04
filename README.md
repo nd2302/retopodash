@@ -68,7 +68,6 @@ Works on Blender 4.2 LTS and newer (tested on 4.2, 5.1, 5.2 and 5.3).
    the surface.
 6. **Fit to Subdivision**, **Finalise Mesh**, then **Thicken for Print** or **Export DXF Lines**.
 
-![A side fairing cut out of a bike scan and rebuilt as a quad cage](docs/images/r1-fairing-cage.png)
 
 More detail: [Getting started](docs/getting-started.md) ·
 [Scans](docs/scans.md) · [Downloaded models](docs/models.md) ·
