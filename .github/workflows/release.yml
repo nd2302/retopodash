@@ -1,0 +1,30 @@
+name: release
+
+# Push a tag like v1.0.0 to publish the extension zip and the skill zip as a GitHub release.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Build
+        run: python scripts/build.py
+      - name: Check the tag matches the manifest
+        run: |
+          v=$(grep -m1 '^version' retopodash/blender_manifest.toml | cut -d'"' -f2)
+          test "v$v" = "${GITHUB_REF_NAME}" || { echo "tag ${GITHUB_REF_NAME} != manifest v$v"; exit 1; }
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          notes=$(awk '/^## /{n++} n==1' CHANGELOG.md | tail -n +2)
+          gh release create "${GITHUB_REF_NAME}" dist/*.zip --title "RetopoDash ${GITHUB_REF_NAME}" --notes "$notes"

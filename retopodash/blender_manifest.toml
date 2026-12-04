@@ -1,0 +1,30 @@
+schema_version = "1.0.0"
+
+id = "retopodash"
+version = "1.0.0"
+name = "RetopoDash"
+tagline = "Rebuild scans and models as clean quad panels for body kits"
+maintainer = "Dash Welt"
+type = "add-on"
+website = "https://github.com/nd2302/retopodash"
+
+tags = ["Modeling", "Mesh", "Import-Export"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+copyright = [
+  "2026 Dash Welt",
+]
+
+[permissions]
+files = "Export DXF line drawings for CAD"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "/.git/",
+  "*.zip",
+]
