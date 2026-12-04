@@ -32,7 +32,12 @@ def main():
         print("%-18s %s  %.1fs" % (name, "ok" if ok else "FAILED", time.time() - t))
         if not ok:
             failed.append(name)
-            print("\n".join(out.splitlines()[-25:]))
+            tail = out.splitlines()[-25:]
+            print("\n".join(tail))
+            if os.environ.get("GITHUB_ACTIONS"):
+                # surface the failure as an annotation (visible without opening the log)
+                msg = "%0A".join(ln.replace("%", "%25") for ln in tail)
+                print("::error title=%s failed::%s" % (name, msg))
     print("\n%d failed" % len(failed) if failed else "\nall passed")
     sys.exit(1 if failed else 0)
 
